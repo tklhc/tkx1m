@@ -1,4 +1,4 @@
-const CACHE='karbur-maliyet-v3';
+const CACHE='karbur-maliyet-v4';
 const SHELL=['./','./index.html','./manifest.json','./icon-192.png','./icon-512.png','./icon-512-maskable.png','./html2pdf.bundle.min.js','./fonts.css',
  './dm-sans-latin-wght-normal.woff2','./dm-sans-latin-ext-wght-normal.woff2','./jetbrains-mono-latin-wght-normal.woff2','./jetbrains-mono-latin-ext-wght-normal.woff2','./space-grotesk-latin-wght-normal.woff2','./space-grotesk-latin-ext-wght-normal.woff2'];
 // Tek bir dosya eksik olsa bile kurulum bozulmasın
